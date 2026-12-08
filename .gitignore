@@ -1,0 +1,19 @@
+# Sequencing data and reference files
+data/
+resources/
+
+# Generated pipeline outputs
+results/
+logs/
+benchmarks/
+
+# Snakemake working files
+.snakemake/
+
+# Temporary and Python files
+*.part
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
